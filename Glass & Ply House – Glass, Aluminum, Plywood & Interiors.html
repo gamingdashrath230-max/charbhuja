@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>Glass &amp; Ply House – Glass, Aluminum, Plywood &amp; Interiors</title>
+<meta name="claude:search" content="Showroom website for a local glass, aluminum and plywood supplier. Browse plywood, laminates, hardware and glass &amp; aluminum work, then enquire by WhatsApp or phone. Black and gold premium look, with an owner-only dashboard for products, prices, stock and orders.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0b0b0c;--card:#151517;--line:#2a2a2d;--gold:#c9a24b;--gold2:#e6c878;--tx:#f4f1ea;--mut:#a39f94;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 "Helvetica Neue",Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(11,11,12,.92);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:Georgia,serif;font-size:19px;color:var(--gold2)}
+nav a{margin-left:16px;font-size:14px;color:var(--mut)}
+.btn{display:inline-block;background:var(--gold);color:#111;border:0;padding:12px 20px;border-radius:4px;font-weight:600;font-size:15px;cursor:pointer}
+.btn.o{background:none;color:var(--gold2);border:1px solid var(--gold)}
+.btn.s{padding:6px 12px;font-size:13px}
+.hero{padding:72px 0 56px;background:radial-gradient(ellipse at 80% 0,#2a2210,transparent 60%)}
+.hero h1{font-size:clamp(32px,7vw,56px);line-height:1.1;max-width:640px}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.hero p{color:var(--mut);max-width:520px;margin:16px 0 26px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+section{padding:48px 0;border-top:1px solid var(--line)}
+section h2{font-size:30px;margin-bottom:6px}
+.sub{color:var(--mut);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.cat{background:var(--card);border:1px solid var(--line);padding:20px;border-radius:6px;cursor:pointer}
+.cat:hover,.cat.on{border-color:var(--gold)}
+.cat b{display:block;color:var(--gold2);font-family:Georgia,serif;font-size:18px;margin-bottom:4px}
+.cat span{color:var(--mut);font-size:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:14px}
+.chip{white-space:nowrap;border:1px solid var(--line);background:none;color:var(--mut);padding:6px 14px;border-radius:20px;cursor:pointer;font-size:14px}
+.chip.on{border-color:var(--gold);color:var(--gold2)}
+.p{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.pi{height:120px;background:linear-gradient(135deg,#222,#3a2f14 60%,#c9a24b55);display:flex;align-items:center;justify-content:center;font:34px Georgia,serif;color:var(--gold2)}
+.pb{padding:14px}
+.pb h3{font-size:16px}
+.pr{color:var(--gold2);font-weight:600;margin:4px 0}
+.st{font-size:12px;color:var(--mut)}
+.st.out{color:#e0735c}
+.pb .btn{margin-top:10px;width:100%;text-align:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+@media(max-width:720px){.two{grid-template-columns:1fr}nav a:not(.keep){display:none}}
+input,select,textarea{width:100%;background:#0f0f10;border:1px solid var(--line);color:var(--tx);padding:10px;border-radius:4px;font:inherit;margin-bottom:10px}
+label{font-size:12px;color:var(--mut)}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+.hrs div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0;font-size:14px}
+#adm{position:fixed;inset:0;background:var(--bg);z-index:20;overflow:auto;display:none;padding-top:env(safe-area-inset-top,0px)}
+#adm.on{display:block}
+.tabs{display:flex;gap:8px;margin:14px 0}
+.tbl{display:grid;gap:8px;grid-template-columns:2fr 1.5fr 1fr 1fr auto;align-items:center;margin-bottom:8px}
+.tbl input,.tbl select{margin:0}
+.ord{grid-template-columns:1fr 1fr 2fr 1fr auto}
+@media(max-width:720px){.tbl{grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding-bottom:10px}}
+#toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--gold);color:#111;padding:8px 16px;border-radius:4px;display:none;z-index:30}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));background:#25d366;color:#062;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;z-index:6}
+</style>
+</head>
+<body>
+<script id="state" type="application/json">{"s":{"name":"Glass & Ply House","tag":"Glass, aluminum, plywood and interior materials – all under one roof.","phone":"+91 96492 52924","wa":"919649252924","addr":"Your shop address, City","map":"Your shop address, City","insta":"","cur":"₹","hours":[["Mon – Sat","9:00 AM – 7:00 PM"],["Sunday","10:00 AM – 2:00 PM"]]},"cats":["Plywood","Laminates & Decorative Sheets","Glass & Aluminum Installation","Custom Glass & Aluminum Work","Hardware & Fittings"],"prods":[{"id":"1","c":0,"n":"8x4 Marine Plywood 18mm","p":2880,"u":"sheet","k":40},{"id":"2","c":0,"n":"8X4 Marine Plywood 12mm","p":2240,"u":"sheet","k":55},{"id":"3","c":1,"n":"White Laminate 1mm","p":1000,"u":"sheet","k":80},{"id":"4","c":1,"n":"High-Gloss Decorative Sheet","p":1800,"u":"sheet","k":0},{"id":"5","c":2,"n":"Sliding Window Installation","p":650,"u":"sq ft","k":999},{"id":"6","c":2,"n":"Aluminum Partition Installation","p":420,"u":"sq ft","k":999},{"id":"7","c":3,"n":"Custom Toughened Glass Door","p":900,"u":"sq ft","k":999},{"id":"8","c":3,"n":"Shower Cubicle (Made to Order)","p":18500,"u":"unit","k":999},{"id":"9","c":4,"n":"Soft-Close Cabinet Hinges","p":180,"u":"pair","k":300},{"id":"10","c":4,"n":"Stainless Steel Handles","p":240,"u":"piece","k":150}],"orders":[]}</script>
+
+<header><div class="wrap"><a href="#top" class="logo" id="lg"></a>
+<nav><a href="#cats">Categories</a><a href="#gal">Gallery</a><a href="#enq">Enquiry</a><a href="#vis">Visit</a><a class="keep" id="tel">Call</a><a class="keep" id="admb" href="#" hidden="" style="color:var(--gold2)">Admin</a></nav></div></header>
+
+<div class="hero" id="top"><div class="wrap"><h1>Premium glass, aluminum &amp; <em>plywood</em> for modern spaces</h1><p id="tag"></p>
+<div class="row"><a class="btn" id="hwa" target="_blank" rel="noopener">WhatsApp enquiry</a><a class="btn o" id="hcall">Click to call</a></div></div></div>
+
+<section id="cats"><div class="wrap"><h2>What we offer</h2><p class="sub">Tap a category to browse products.</p><div class="grid" id="catg"></div></div></section>
+<section id="gal"><div class="wrap"><h2>Product gallery</h2><p class="sub">Prices are indicative; stock is updated by our team.</p><div class="chips" id="chips"></div><div class="grid" id="pg"></div></div></section>
+
+<section id="enq"><div class="wrap two"><div><h2>Send an enquiry</h2><p class="sub">Tell us what you need and we’ll reply on WhatsApp.</p></div>
+<div><label>Your name</label><input id="en"><label>Phone</label><input id="ep" type="tel"><label>What do you need?</label><textarea id="em" rows="3" placeholder="e.g. 10 sheets of 18mm plywood, glass door 7×3 ft"></textarea><button class="btn" id="es">Send via WhatsApp</button></div></div></section>
+
+<section id="vis"><div class="wrap two"><div><h2>Visit our showroom</h2><p class="sub" id="ad"></p><div class="row"><a class="btn o" id="mp" target="_blank" rel="noopener">Open in Google Maps</a><a class="btn o" id="ig" target="_blank" rel="noopener" hidden="">Instagram</a></div></div><div><h3 style="margin-bottom:8px">Opening hours</h3><div class="hrs" id="hr"></div></div></div></section>
+<footer><div class="wrap" id="ft"></div></footer>
+<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+
+<div id="adm"><div class="wrap" style="padding-bottom:60px"><div class="row" style="justify-content:space-between;align-items:center;padding-top:14px"><h2>Admin dashboard</h2><div class="row"><button class="btn" id="sv">Save &amp; publish</button><button class="btn o" id="cl">Close</button></div></div>
+<div class="tabs"><button class="chip on" data-t="p">Products</button><button class="chip" data-t="o">Orders</button><button class="chip" data-t="s">Business details</button></div><div id="ab"></div></div></div>
+<div id="toast"></div>
+
+<script>
+const SRC='<!doctype html>\n'+document.documentElement.outerHTML;
+let D=JSON.parse(document.getElementById('state').textContent);
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tel=()=>'tel:'+D.s.phone.replace(/[^+\d]/g,'');
+const wa=t=>'https://wa.me/'+D.s.wa.replace(/\D/g,'')+(t?'?text='+encodeURIComponent(t):'');
+let cat=-1,tab='p';
+function render(){const s=D.s;
+ $('lg').textContent=s.name;document.title=s.name;$('tag').textContent=s.tag;
+ ['tel','hcall'].forEach(i=>$(i).href=tel());
+ $('hwa').href=$('fab').href=wa('Hello, I would like to enquire about your products.');
+ $('catg').innerHTML=D.cats.map((c,i)=>`<div class="cat ${cat===i?'on':''}" data-c="${i}"><b>${esc(c)}</b><span>${D.prods.filter(p=>p.c===i).length} items</span></div>`).join('');
+ $('chips').innerHTML=['All',...D.cats].map((c,i)=>`<button class="chip ${cat===i-1?'on':''}" data-c="${i-1}">${esc(c)}</button>`).join('');
+ $('pg').innerHTML=D.prods.filter(p=>cat<0||p.c===cat).map(p=>`<div class="p"><div class="pi">${esc(p.n[0])}</div><div class="pb"><h3>${esc(p.n)}</h3><div class="pr">${esc(s.cur)}${Number(p.p).toLocaleString()} / ${esc(p.u)}</div><div class="st ${p.k<=0?'out':''}">${p.k<=0?'Out of stock – ask for ETA':p.k>=999?'Made to order':'In stock'}</div><a class="btn o s" target="_blank" rel="noopener" href="${wa('Hi, I am interested in: '+p.n)}">Enquire</a></div></div>`).join('')||'<p class="sub">No products yet.</p>';
+ $('ad').textContent=s.addr;$('mp').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.map);
+ $('ig').hidden=!s.insta;if(s.insta)$('ig').href='https://instagram.com/'+s.insta.replace('@','');
+ $('hr').innerHTML=s.hours.map(h=>`<div><span>${esc(h[0])}</span><span>${esc(h[1])}</span></div>`).join('');
+ $('ft').innerHTML=`© ${new Date().getFullYear()} ${esc(s.name)} · <a href="${tel()}">${esc(s.phone)}</a>`;
+}
+document.addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){cat=cat===+c.dataset.c&&c.classList.contains('cat')?-1:+c.dataset.c;render();$('gal').scrollIntoView()}});
+$('es').onclick=()=>{const n=$('en').value.trim(),p=$('ep').value.trim(),m=$('em').value.trim();if(!m){$('em').focus();return}
+ window.open(wa(`Enquiry from ${n||'a customer'} (${p||'no phone'}): ${m}`),'_blank','noopener')};
+
+// ---------- admin ----------
+const inp=(v,k,i,t,ex='')=>`<input ${ex} value="${esc(v)}" data-k="${k}" data-i="${i}" data-t="${t}">`;
+function admin(){const a=$('ab');
+ if(tab==='p'){a.innerHTML=D.prods.map((p,i)=>`<div class="tbl">${inp(p.n,'n',i,'p','placeholder="Name"')}<select data-k="c" data-i="${i}" data-t="p">${D.cats.map((c,j)=>`<option value="${j}" ${p.c===j?'selected':''}>${esc(c)}</option>`).join('')}</select>${inp(p.p,'p',i,'p','type="number" placeholder="Price"')}${inp(p.k,'k',i,'p','type="number" placeholder="Stock (999 = made to order)"')}<button class="btn o s" data-del="p${i}">✕</button></div>`).join('')+'<button class="btn o s" id="add">+ Add product</button><p class="sub" style="margin-top:10px">Stock 0 shows “Out of stock”; 999 shows “Made to order”.</p>'}
+ if(tab==='o'){a.innerHTML=D.orders.map((o,i)=>`<div class="tbl ord">${inp(o.n,'n',i,'o','placeholder="Customer"')}${inp(o.ph,'ph',i,'o','placeholder="Phone"')}${inp(o.it,'it',i,'o','placeholder="Items / notes"')}<select data-k="st" data-i="${i}" data-t="o">${['New','Confirmed','Ready','Delivered','Cancelled'].map(x=>`<option ${o.st===x?'selected':''}>${x}</option>`).join('')}</select><button class="btn o s" data-del="o${i}">✕</button></div>`).join('')+'<button class="btn o s" id="add">+ Add order</button>'}
+ if(tab==='s'){const s=D.s,f=[['name','Business name'],['tag','Tagline'],['phone','Phone (shown & click-to-call)'],['wa','WhatsApp number, digits only with country code'],['addr','Address'],['map','Google Maps search text'],['insta','Instagram handle'],['cur','Currency symbol']];
+  a.innerHTML=f.map(([k,l])=>`<label>${l}</label>${inp(s[k],k,0,'s')}`).join('')+'<h3 style="margin:14px 0 6px">Business timings</h3>'+s.hours.map((h,i)=>`<div class="tbl" style="grid-template-columns:1fr 1fr auto">${inp(h[0],'0',i,'h')}${inp(h[1],'1',i,'h')}<button class="btn o s" data-del="h${i}">✕</button></div>`).join('')+'<button class="btn o s" id="add">+ Add timing</button>'}
+}
+$('ab').addEventListener('input',e=>{const t=e.target,k=t.dataset.k;if(!k)return;const i=+t.dataset.i,v=t.type==='number'||k==='c'?+t.value:t.value;
+ ({p:()=>D.prods[i][k]=v,o:()=>D.orders[i][k]=v,s:()=>D.s[k]=v,h:()=>D.s.hours[i][k]=v})[t.dataset.t]()});
+$('ab').addEventListener('click',e=>{const t=e.target;
+ if(t.id==='add'){if(tab==='p')D.prods.push({id:String(Date.now()),c:0,n:'New product',p:0,u:'unit',k:0});if(tab==='o')D.orders.push({n:'',ph:'',it:'',st:'New'});if(tab==='s')D.s.hours.push(['Day','Time']);admin()}
+ if(t.dataset.del){const x=t.dataset.del,i=+x.slice(1);if(x[0]==='p')D.prods.splice(i,1);if(x[0]==='o')D.orders.splice(i,1);if(x[0]==='h')D.s.hours.splice(i,1);admin()}});
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;document.querySelectorAll('.tabs .chip').forEach(x=>x.classList.toggle('on',x===b));admin()};
+$('admb').onclick=e=>{e.preventDefault();$('adm').classList.add('on');admin()};
+$('cl').onclick=()=>{$('adm').classList.remove('on');render()};
+function toast(t){const x=$('toast');x.textContent=t;x.style.display='block';setTimeout(()=>x.style.display='none',3000)}
+let A=null;
+$('sv').onclick=async()=>{if(!A)return toast('Publishing unavailable');
+ const json=JSON.stringify(D).replace(/</g,'\\u003c');
+ const html=SRC.replace(/(<script id="state" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+json+b);
+ try{await A.publish(html)}catch(err){toast('Could not save: '+(err.code||err.message))}};
+render();
+(async()=>{try{const u=await claude.use('user');if(u&&await u.canEdit()){A=await claude.use('artifact');if(A)$('admb').hidden=false}}catch(e){}})();
+</script></body></html>
